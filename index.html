@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drogaria Ultrapopular | Ralio e Oliveira LTDA</title>
+  <meta name="description" content="Drogaria Ultrapopular em Fatima do Sul/MS. Medicamentos, perfumaria, higiene, conveniencia e atendimento humanizado para voce e sua familia.">
+  <meta name="keywords" content="Drogaria Ultrapopular, farmacia em Fatima do Sul, medicamentos, perfumaria, Ralio e Oliveira LTDA">
+  <meta name="author" content="Ralio e Oliveira LTDA">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Drogaria Ultrapopular | Cuidando de voce">
+  <meta property="og:description" content="Farmacia em Fatima do Sul/MS com atendimento humanizado, medicamentos, perfumaria e precos acessiveis.">
+  <meta property="og:url" content="https://redeultrapopularms.com.br/">
+  <meta property="og:image" content="https://redeultrapopularms.com.br/img/og-image.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "sans-serif"] },
+          colors: {
+            primary: { DEFAULT: "#c8102e", dark: "#8f0c21" },
+            accent: { DEFAULT: "#f5a400", soft: "#ffd35a" },
+            ink: "#18181b"
+          },
+          boxShadow: {
+            glow: "0 18px 55px rgba(200,16,46,.34)"
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-zinc-950 text-white antialiased">
+  <header id="siteHeader" class="fixed left-0 right-0 top-0 z-50 transition-transform duration-500">
+    <div class="mx-auto mt-4 flex w-[calc(100%-1.5rem)] max-w-7xl items-center justify-between rounded-lg border border-white/15 bg-white/10 px-4 py-3 shadow-2xl backdrop-blur-xl md:px-6">
+      <a href="#inicio" class="flex items-center gap-3" aria-label="Drogaria Ultrapopular">
+        <span class="grid h-11 w-11 place-items-center rounded-lg bg-white text-primary shadow-glow">
+          <span class="text-2xl font-black">+</span>
+        </span>
+        <span class="leading-tight">
+          <span class="block text-xs font-semibold uppercase text-white/70">Drogarias</span>
+          <span class="block text-xl font-black text-accent">Ultra <span class="text-white">Popular</span></span>
+        </span>
+      </a>
+      <nav class="hidden items-center gap-7 text-sm font-semibold text-white/85 lg:flex">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#sobre" class="nav-link">Sobre Nos</a>
+        <a href="#servicos" class="nav-link">Servicos</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+      <div class="hidden items-center gap-3 lg:flex">
+        <a href="https://api.whatsapp.com/send?phone=556734671032&text=Ola%2C%20quero%20fazer%20um%20pedido%20na%20Drogaria%20Ultrapopular." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-lg bg-green-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-green-950/30 transition hover:-translate-y-0.5 hover:bg-green-400">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Peca pelo WhatsApp
+        </a>
+      </div>
+      <button id="menuButton" class="grid h-11 w-11 place-items-center rounded-lg border border-white/15 bg-white/10 text-white lg:hidden" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mx-auto mt-2 hidden w-[calc(100%-1.5rem)] max-w-7xl rounded-lg border border-white/15 bg-zinc-950/90 p-4 shadow-2xl backdrop-blur-xl lg:hidden">
+      <a href="#inicio" class="mobile-link">Inicio</a>
+      <a href="#sobre" class="mobile-link">Sobre Nos</a>
+      <a href="#servicos" class="mobile-link">Servicos</a>
+      <a href="#galeria" class="mobile-link">Galeria</a>
+      <a href="#contato" class="mobile-link">Contato</a>
+      <a href="https://api.whatsapp.com/send?phone=556734671032&text=Ola%2C%20quero%20fazer%20um%20pedido%20na%20Drogaria%20Ultrapopular." target="_blank" rel="noopener" class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-green-500 px-5 py-3 text-sm font-bold text-white">
+        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        Peca pelo WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero relative grid min-h-screen place-items-center overflow-hidden">
+      <img src="img/1.jpeg" alt="Fachada iluminada da Drogaria Ultrapopular" class="absolute inset-0 h-full w-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-br from-black/85 via-primary-dark/55 to-black/80"></div>
+      <div class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-zinc-950 to-transparent"></div>
+      <div class="reveal relative z-10 mx-auto w-full max-w-7xl px-6 pt-28">
+        <div class="max-w-4xl">
+          <span class="inline-flex rounded-lg border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold uppercase tracking-[.18em] text-accent backdrop-blur-xl">Fatima do Sul - MS</span>
+          <h1 class="mt-7 text-5xl font-black leading-none text-white md:text-7xl lg:text-8xl">Drogaria Ultra Popular</h1>
+          <p class="mt-6 max-w-2xl text-xl leading-8 text-white/85 md:text-2xl">Cuidando de voce e da sua familia com atendimento humanizado, variedade e precos justos todos os dias.</p>
+          <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+            <a href="https://api.whatsapp.com/send?phone=556734671032&text=Ola%2C%20quero%20fazer%20um%20pedido%20na%20Drogaria%20Ultrapopular." target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-accent px-7 py-4 text-base font-black text-zinc-950 shadow-glow transition hover:-translate-y-1 hover:bg-accent-soft">Faca seu Pedido</a>
+            <a href="#contato" class="inline-flex items-center justify-center rounded-lg border border-white/20 bg-white/10 px-7 py-4 text-base font-bold text-white backdrop-blur-xl transition hover:-translate-y-1 hover:bg-white/20">Ver localizacao</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section-pad bg-zinc-950">
+      <div class="mx-auto max-w-5xl px-6 text-center">
+        <span class="section-eyebrow reveal">Nossa Historia</span>
+        <h2 class="reveal mt-3 text-4xl font-black text-white md:text-6xl">Confiança construida com cuidado de verdade</h2>
+        <div class="reveal mt-8 space-y-5 rounded-lg border border-white/10 bg-white/[.06] p-6 text-left text-lg leading-8 text-white/78 shadow-2xl backdrop-blur-xl md:p-10">
+          <p>A historia da Drogaria Ultra Popular em Fatima do Sul e construida sobre um pilar fundamental: o cuidado com a saude e o bem-estar da nossa comunidade. Nossa jornada comecou com o proposito de oferecer um atendimento humanizado, aliando excelencia farmaceutica a precos justos e acessiveis para todos.</p>
+          <p>Com mais de uma decada de dedicacao, trabalhamos incansavelmente para nos tornarmos nao apenas uma farmacia, mas um ponto de confianca para as familias da nossa regiao. Valorizamos cada passo dessa caminhada e o relacionamento duradouro que construimos com a cidade.</p>
+          <p>Por tras do nosso balcao, existe uma gestao familiar e uma equipe unida. Acreditamos que a forca do nosso negocio vem do cuidado interno com nossos colaboradores, o que se reflete diretamente no sorriso e na atencao dedicados a cada cliente que entra em nossa loja.</p>
+          <p>Mais do que dispensar medicamentos, nosso compromisso diario e promover qualidade de vida. Olhamos para a nossa trajetoria ate aqui com profunda gratidao e continuamos de portas abertas, prontos para cuidar de voce e da sua familia por muitos anos mais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section-pad bg-gradient-to-b from-zinc-950 to-primary-dark">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="mx-auto max-w-3xl text-center">
+          <span class="section-eyebrow reveal">Servicos</span>
+          <h2 class="reveal mt-3 text-4xl font-black md:text-6xl">Tudo para sua rotina de saude</h2>
+        </div>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="service-card reveal">
+            <svg class="mx-auto mb-4 h-12 w-12 text-accent" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <g fill="currentColor"> <path fill="none" d="M0 0H24V24H0z" /> <path d="M19 2v2h-2v3c1.657 0 3 1.343 3 3v11c0 .552-.448 1-1 1H5c-.552 0-1-.448-1-1V10c0-1.657 1.343-3 3-3V4H5V2h14zm-2 7H7c-.552 0-1 .448-1 1v10h12V10c0-.552-.448-1-1-1zm-4 2v2h2v2h-2.001L13 17h-2l-.001-2H9v-2h2v-2h2zm2-7H9v3h6V4z" /> </g> </svg>
+            <h3>Medicamentos</h3>
+            <p>Medicamentos de referencia, similares e genericos com orientacao atenta para o uso correto.</p>
+          </article>
+          <article class="service-card reveal">
+            <svg class="mx-auto mb-4 h-12 w-12 text-accent" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 442" xml:space="preserve"> <g> <path d="M231.5,50.5c0-5.79-4.71-10.5-10.5-10.5c-5.79,0-10.5,4.71-10.5,10.5S215.21,61,221,61C226.79,61,231.5,56.29,231.5,50.5z" /> <path d="M346,163.682h-60V122c0-5.522-4.478-10-10-10h-10V10c0-5.523-4.478-10-10-10h-70c-5.523,0-10,4.477-10,10v102h-10 c-5.523,0-10,4.478-10,10v41.682H96c-11.028,0-20,8.972-20,20V422c0,11.028,8.972,20,20,20h250c11.028,0,20-8.972,20-20V183.682 C366,172.653,357.028,163.682,346,163.682z M196,20h50v92h-50V20z M96,422V183.682h70c5.523,0,10-4.477,10-10V132h35v71.682h-85 c-5.523,0-10,4.478-10,10V392c0,5.522,4.477,10,10,10h190c5.522,0,10-4.478,10-10v-60.892c0-5.522-4.478-10-10-10s-10,4.478-10,10 V382H136V223.682h75V352c0,5.522,4.477,10,10,10c5.523,0,10-4.478,10-10V223.682h75V297c0,5.522,4.478,10,10,10s10-4.478,10-10 v-83.318c0-5.522-4.478-10-10-10h-85V132h35v41.682c0,5.523,4.478,10,10,10h70L346.002,422H96z" /> </g> </svg>
+            <h3>Perfumaria</h3>
+            <p>Cosmeticos, higiene pessoal, cuidados diarios e produtos selecionados para toda a familia.</p>
+          </article>
+          <article class="service-card reveal">
+            <svg class="mx-auto mb-4 h-12 w-12 text-accent" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M19 2C19 2 21 3.2 21 6C21 8.8 19 10 19 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M17 4C17 4 18 4.6 18 6C18 7.4 17 8 17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M17.9975 18C18 17.8358 18 17.669 18 17.5C18 15.0147 14.4183 13 10 13C5.58172 13 2 15.0147 2 17.5C2 19.9853 2 22 10 22C12.231 22 13.8398 21.8433 15 21.5634" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <h3>Atendimento</h3>
+            <p>Equipe preparada para acolher, orientar e ajudar voce a encontrar o que precisa com agilidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section-pad bg-zinc-100 text-zinc-950">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <span class="section-eyebrow reveal text-primary">Galeria</span>
+            <h2 class="reveal mt-3 max-w-2xl text-4xl font-black md:text-6xl">Uma loja ampla, iluminada e pronta para receber voce</h2>
+          </div>
+          <p class="reveal max-w-md text-lg leading-8 text-zinc-600">Confira detalhes da fachada, estrutura interna, corredores e setores da Drogaria Ultrapopular.</p>
+        </div>
+        <div class="gallery-grid mt-12">
+          <img class="reveal" src="img/2.jpeg" alt="Fachada da Drogaria Ultrapopular durante o dia">
+          <img class="reveal" src="img/3.jpeg" alt="Interior da drogaria com clientes e ofertas">
+          <img class="reveal" src="img/5.jpeg" alt="Corredores internos da Drogaria Ultrapopular">
+          <img class="reveal" src="img/6.jpeg" alt="Prateleiras com medicamentos e suplementos">
+          <img class="reveal" src="img/8.jpeg" alt="Setor interno com produtos infantis e medicamentos">
+          <img class="reveal" src="img/10.jpeg" alt="Fachada iluminada da Drogaria Ultrapopular a noite">
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section-pad bg-zinc-950">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="mx-auto max-w-3xl text-center">
+          <span class="section-eyebrow reveal">Contato e Localizacao</span>
+          <h2 class="reveal mt-3 text-4xl font-black md:text-6xl">Passe na loja ou peca pelo WhatsApp</h2>
+        </div>
+        <div class="mt-12 grid gap-6 lg:grid-cols-2 lg:items-stretch">
+          <div class="reveal rounded-lg border border-white/10 bg-white/[.06] p-6 backdrop-blur-xl md:p-9">
+            <dl class="space-y-5">
+              <div><dt>CNPJ</dt><dd>24.437.271/0001-77</dd></div>
+              <div><dt>Nome empresarial</dt><dd>Ralio e Oliveira LTDA</dd></div>
+              <div><dt>Nome fantasia</dt><dd>Drogaria Ultrapopular</dd></div>
+              <div><dt>Logradouro, numero e complemento</dt><dd>Avenida 9 de Julho, 1263</dd></div>
+              <div><dt>Bairro/Distrito</dt><dd>Centro</dd></div>
+              <div><dt>Municipio - UF</dt><dd>Fatima do Sul - MS</dd></div>
+              <div><dt>CEP</dt><dd>79700-000</dd></div>
+              <div><dt>Telefone</dt><dd><a href="https://api.whatsapp.com/send?phone=556734671032&text=Ola%2C%20quero%20fazer%20um%20pedido%20na%20Drogaria%20Ultrapopular." target="_blank" rel="noopener">(67) 3467-1032</a></dd></div>
+              <div><dt>Endereco eletronico</dt><dd><a href="mailto:ULTRAPOPULAR.FTS@GMAIL.COM">ULTRAPOPULAR.FTS@GMAIL.COM</a></dd></div>
+            </dl>
+          </div>
+          <div class="reveal overflow-hidden rounded-lg border border-white/10 bg-white/[.06] backdrop-blur-xl">
+            <iframe title="Mapa da Drogaria Ultrapopular" class="h-[500px] w-full lg:h-full" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Avenida%209%20de%20Julho%201263%20Centro%20Fatima%20do%20Sul%20MS&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-black px-6 py-8 text-white/70">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 text-sm md:flex-row md:items-center">
+      <p>© 2026 Ralio e Oliveira LTDA - CNPJ 24.437.271/0001-77</p>
+      <button id="privacyOpen" class="text-left font-semibold text-accent transition hover:text-white">Politica de Privacidade</button>
+    </div>
+  </footer>
+
+  <div id="privacyModal" class="fixed inset-0 z-[70] hidden place-items-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <div class="max-h-[90vh] w-full max-w-3xl overflow-auto rounded-lg border border-white/15 bg-zinc-950 p-6 shadow-2xl md:p-8">
+      <div class="flex items-start justify-between gap-5">
+        <h2 id="privacyTitle" class="text-2xl font-black text-white">Politica de Privacidade</h2>
+        <button id="privacyClose" class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/10 text-2xl leading-none text-white transition hover:bg-white/20" aria-label="Fechar politica de privacidade">×</button>
+      </div>
+      <div class="mt-5 space-y-4 text-sm leading-7 text-white/75">
+        <p>Este site tem finalidade institucional e apresenta informacoes sobre a Drogaria Ultrapopular, seus servicos, contato e localizacao.</p>
+        <p>Nao coletamos dados pessoais por formularios, cadastros ou areas restritas. Links externos, como WhatsApp, telefone, e-mail e Google Maps, podem direcionar o visitante para plataformas de terceiros, sujeitas as suas proprias politicas de privacidade.</p>
+        <p>Podemos atualizar esta politica para refletir melhorias no site ou ajustes legais. Em caso de duvidas, entre em contato pelos canais informados nesta pagina.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
